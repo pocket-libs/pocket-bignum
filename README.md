@@ -117,7 +117,7 @@ Here's how it compares to GMP 6.3 / MPFR 4.2.2: the ratio is PocketBignum's time
 | mpfr 256-bit mul, div | 1.1–1.3× | 1.1× |
 | mpfr 256-bit add_d, mul_z, cmp, set_d, get_d, get_str, set_str | 0.4–1.8× | 0.4–1.5× |
 | mpfr pow, pow_z | 1.6–2.3× | 1.5–2.3× |
-| **all 103 benchmarks (geometric mean)** | **1.08×** | **1.08×** |
+| **all 103 benchmarks (geometric mean)** | **1.05×** | **1.06×** |
 
 > [!NOTE]
 > In whole programs - arithmetic loops, `powm`, primality tests, conversions, small rationals - that's within 0.8–1.2× of GMP. Where you'll actually notice the difference is with numbers of tens of thousands of limbs (e.g. `3^3000000`), or long sums of big fractions: there, it's 2–3× slower.
